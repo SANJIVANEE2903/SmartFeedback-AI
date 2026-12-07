@@ -1,0 +1,61 @@
+﻿feedback,sentiment,category
+"The teaching quality is excellent and teachers explain concepts clearly.",positive,teaching
+"I really enjoyed the practical sessions and laboratory experiments.",positive,infrastructure
+"The course content is useful and relevant to industry requirements.",positive,curriculum
+"The faculty members are supportive and always ready to help students.",positive,teaching
+"The library has excellent resources and a peaceful study environment.",positive,infrastructure
+"The placement training sessions improved my interview skills.",positive,placement
+"The online learning materials are helpful and easy to understand.",positive,curriculum
+"The examination process was smooth and well organized.",positive,examination
+"The college provides excellent facilities for students.",positive,infrastructure
+"The teachers encourage students to participate in activities.",positive,teaching
+"The practical assignments helped me understand programming better.",positive,curriculum
+"The administration staff responded quickly to my queries.",positive,administration
+"The placement cell provides good career guidance.",positive,placement
+"The classroom environment is comfortable and clean.",positive,infrastructure
+"The faculty explains difficult topics with simple examples.",positive,teaching
+"The workshops were informative and improved my technical knowledge.",positive,curriculum
+"The college supports extracurricular activities and student development.",positive,administration
+"The laboratory equipment is modern and works properly.",positive,infrastructure
+"The course structure is well planned and easy to follow.",positive,curriculum
+"The teachers provide useful feedback on assignments.",positive,teaching
+"The teaching quality is very poor and concepts are not explained properly.",negative,teaching
+"The laboratory computers are outdated and frequently stop working.",negative,infrastructure
+"The course syllabus is outdated and not industry relevant.",negative,curriculum
+"The faculty members do not respond to student questions.",negative,teaching
+"The library lacks important books and learning resources.",negative,infrastructure
+"The placement training sessions are ineffective and poorly organized.",negative,placement
+"The online study materials are confusing and incomplete.",negative,curriculum
+"The examination schedule changes without proper notification.",negative,examination
+"The college facilities are poorly maintained.",negative,infrastructure
+"The teachers do not encourage students to ask questions.",negative,teaching
+"The practical assignments are too difficult and poorly explained.",negative,curriculum
+"The administration staff takes too long to resolve complaints.",negative,administration
+"The placement cell does not provide sufficient job opportunities.",negative,placement
+"The classrooms are dirty and have insufficient seating.",negative,infrastructure
+"The faculty uses outdated teaching methods.",negative,teaching
+"The workshops were unorganized and not useful.",negative,curriculum
+"The college does not provide adequate support for student activities.",negative,administration
+"The laboratory equipment is frequently unavailable.",negative,infrastructure
+"The course structure is confusing and poorly organized.",negative,curriculum
+"The teachers rarely provide feedback on assignments.",negative,teaching
+"The teaching sessions are conducted according to the timetable.",neutral,teaching
+"The laboratory is located in the main academic building.",neutral,infrastructure
+"The course includes programming and database subjects.",neutral,curriculum
+"The faculty conducts lectures from Monday to Friday.",neutral,teaching
+"The library opens in the morning and closes in the evening.",neutral,infrastructure
+"The placement department organizes company presentations.",neutral,placement
+"The course materials are available through the college portal.",neutral,curriculum
+"The examination is conducted at the end of the semester.",neutral,examination
+"The college has classrooms on multiple floors.",neutral,infrastructure
+"The teachers provide lectures using presentation slides.",neutral,teaching
+"The practical sessions are included in the weekly timetable.",neutral,curriculum
+"The administration office handles student documentation.",neutral,administration
+"The placement cell shares recruitment notifications with students.",neutral,placement
+"The classrooms have projectors and whiteboards.",neutral,infrastructure
+"The faculty follows the prescribed academic syllabus.",neutral,teaching
+"The college conducts technical workshops during the semester.",neutral,curriculum
+"The student support office operates during college hours.",neutral,administration
+"The laboratory contains computers for programming practice.",neutral,infrastructure
+"The course has internal and external examinations.",neutral,examination
+"The teachers distribute assignment instructions through the portal.",neutral,teaching

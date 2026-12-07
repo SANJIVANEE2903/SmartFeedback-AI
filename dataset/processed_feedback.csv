@@ -1,0 +1,61 @@
+feedback,sentiment,category,cleaned_feedback
+The teaching quality is excellent and teachers explain concepts clearly.,positive,teaching,teach qualiti excel teacher explain concept clearli
+I really enjoyed the practical sessions and laboratory experiments.,positive,infrastructure,realli enjoy practic session laboratori experi
+The course content is useful and relevant to industry requirements.,positive,curriculum,cours content use relev industri requir
+The faculty members are supportive and always ready to help students.,positive,teaching,faculti member support readi help student
+The library has excellent resources and a peaceful study environment.,positive,infrastructure,librari excel resourc peac studi environ
+The placement training sessions improved my interview skills.,positive,placement,placement train session improv interview skill
+The online learning materials are helpful and easy to understand.,positive,curriculum,onlin learn materi help easi understand
+The examination process was smooth and well organized.,positive,examination,examin process smooth organ
+The college provides excellent facilities for students.,positive,infrastructure,colleg provid excel facil student
+The teachers encourage students to participate in activities.,positive,teaching,teacher encourag student particip activ
+The practical assignments helped me understand programming better.,positive,curriculum,practic assign help understand program better
+The administration staff responded quickly to my queries.,positive,administration,administr staff respond quickli queri
+The placement cell provides good career guidance.,positive,placement,placement cell provid good career guidanc
+The classroom environment is comfortable and clean.,positive,infrastructure,classroom environ comfort clean
+The faculty explains difficult topics with simple examples.,positive,teaching,faculti explain difficult topic simpl exampl
+The workshops were informative and improved my technical knowledge.,positive,curriculum,workshop inform improv technic knowledg
+The college supports extracurricular activities and student development.,positive,administration,colleg support extracurricular activ student develop
+The laboratory equipment is modern and works properly.,positive,infrastructure,laboratori equip modern work properli
+The course structure is well planned and easy to follow.,positive,curriculum,cours structur plan easi follow
+The teachers provide useful feedback on assignments.,positive,teaching,teacher provid use feedback assign
+The teaching quality is very poor and concepts are not explained properly.,negative,teaching,teach qualiti veri poor concept not explain properli
+The laboratory computers are outdated and frequently stop working.,negative,infrastructure,laboratori comput outdat frequent stop work
+The course syllabus is outdated and not industry relevant.,negative,curriculum,cours syllabu outdat not industri relev
+The faculty members do not respond to student questions.,negative,teaching,faculti member not respond student question
+The library lacks important books and learning resources.,negative,infrastructure,librari lack import book learn resourc
+The placement training sessions are ineffective and poorly organized.,negative,placement,placement train session ineffect poorli organ
+The online study materials are confusing and incomplete.,negative,curriculum,onlin studi materi confus incomplet
+The examination schedule changes without proper notification.,negative,examination,examin schedul chang proper notif
+The college facilities are poorly maintained.,negative,infrastructure,colleg facil poorli maintain
+The teachers do not encourage students to ask questions.,negative,teaching,teacher not encourag student ask question
+The practical assignments are too difficult and poorly explained.,negative,curriculum,practic assign too difficult poorli explain
+The administration staff takes too long to resolve complaints.,negative,administration,administr staff take too long resolv complaint
+The placement cell does not provide sufficient job opportunities.,negative,placement,placement cell doe not provid suffici job opportun
+The classrooms are dirty and have insufficient seating.,negative,infrastructure,classroom dirti insuffici seat
+The faculty uses outdated teaching methods.,negative,teaching,faculti use outdat teach method
+The workshops were unorganized and not useful.,negative,curriculum,workshop unorgan not use
+The college does not provide adequate support for student activities.,negative,administration,colleg doe not provid adequ support student activ
+The laboratory equipment is frequently unavailable.,negative,infrastructure,laboratori equip frequent unavail
+The course structure is confusing and poorly organized.,negative,curriculum,cours structur confus poorli organ
+The teachers rarely provide feedback on assignments.,negative,teaching,teacher rare provid feedback assign
+The teaching sessions are conducted according to the timetable.,neutral,teaching,teach session conduct accord timet
+The laboratory is located in the main academic building.,neutral,infrastructure,laboratori locat main academ build
+The course includes programming and database subjects.,neutral,curriculum,cours includ program databas subject
+The faculty conducts lectures from Monday to Friday.,neutral,teaching,faculti conduct lectur monday friday
+The library opens in the morning and closes in the evening.,neutral,infrastructure,librari open morn close even
+The placement department organizes company presentations.,neutral,placement,placement depart organ compani present
+The course materials are available through the college portal.,neutral,curriculum,cours materi avail colleg portal
+The examination is conducted at the end of the semester.,neutral,examination,examin conduct end semest
+The college has classrooms on multiple floors.,neutral,infrastructure,colleg classroom multipl floor
+The teachers provide lectures using presentation slides.,neutral,teaching,teacher provid lectur use present slide
+The practical sessions are included in the weekly timetable.,neutral,curriculum,practic session includ weekli timet
+The administration office handles student documentation.,neutral,administration,administr offic handl student document
+The placement cell shares recruitment notifications with students.,neutral,placement,placement cell share recruit notif student
+The classrooms have projectors and whiteboards.,neutral,infrastructure,classroom projector whiteboard
+The faculty follows the prescribed academic syllabus.,neutral,teaching,faculti follow prescrib academ syllabu
+The college conducts technical workshops during the semester.,neutral,curriculum,colleg conduct technic workshop semest
+The student support office operates during college hours.,neutral,administration,student support offic oper colleg hour
+The laboratory contains computers for programming practice.,neutral,infrastructure,laboratori contain comput program practic
+The course has internal and external examinations.,neutral,examination,cours intern extern examin
+The teachers distribute assignment instructions through the portal.,neutral,teaching,teacher distribut assign instruct portal
